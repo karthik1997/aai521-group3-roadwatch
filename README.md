@@ -59,3 +59,11 @@ The Colab results are preserved as separate image files so that GitHub can displ
 ![Failure cases](figures/failure_cases.png)
 
 [Browse all ten figures](figures/). Three especially large in-notebook images were omitted from the GitHub-rendered notebook copy, but the corresponding separate PNGs are retained. **See [RESULTS.md](RESULTS.md) for the recorded figures and their interpretation.**
+
+To reconstruct the **complete** original-size notebook, including every embedded output image, clone this repository and run:
+
+```bash
+python scripts/rebuild_full_notebook.py
+```
+
+This writes `Group3_RoadWatch_Full_Executed.ipynb`. The reconstruction script has been tested against a local copy of the final notebook and the preserved image outputs.
