@@ -45,3 +45,17 @@ The GitHub link represents the **code deliverable** only. AAI-521 also requires 
 ## License and use
 
 Coursework for academic review. Dataset images and pretrained model weights retain their respective upstream terms.
+
+## Recorded result figures
+
+The Colab results are preserved as separate image files so that GitHub can display them without an excessively large notebook file:
+
+![Baseline / fine-tuned comparison](figures/baseline_comparison.png)
+
+![Training curves](figures/training_history.png)
+
+![Model confusion matrix](figures/confusion_matrix.png)
+
+![Failure cases](figures/failure_cases.png)
+
+[Browse all ten figures](figures/). Three especially large in-notebook images were omitted from the GitHub-rendered notebook copy, but the corresponding separate PNGs are retained. **See [RESULTS.md](RESULTS.md) for the recorded figures and their interpretation.**
