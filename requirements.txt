@@ -1,0 +1,10 @@
+# Colab environment for the recorded run (Tesla T4)
+# Torch and CUDA versions are managed by Google Colab.
+ultralytics==8.4.230
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=10
+PyYAML>=6
+seaborn>=0.12
+nbformat>=5.8
